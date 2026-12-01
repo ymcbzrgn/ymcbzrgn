@@ -114,7 +114,7 @@ export default function Taskbar() {
         </button>
         <button
           className="taskbar__privacy"
-          onClick={() => window.open('/privacy.html', '_blank')}
+          onClick={() => window.open('/privacy.html', '_blank', 'noopener,noreferrer')}
           title="Privacy Policy"
           aria-label="Privacy Policy"
         >
